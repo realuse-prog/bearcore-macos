@@ -12,7 +12,31 @@
 >
 > **First launch** · [Step-by-step guide with screenshots](INSTALL.md). This build has an ad hoc signature and lacks Developer ID signing and Apple notarization. If macOS cannot verify the developer, verify the DMG and follow the illustrated guide. Keep system protections enabled.
 
-Exporting a video or compiling a project? Click the menu bar to see per-core CPU usage, memory pressure and CPU temperature. Pin a chart to your desktop to watch the load change while you work.
+Keep an eye on your Mac while exporting a video or compiling a project. Pin any chart to your desktop to track changes as you work.
+
+## In the macOS menu bar
+
+<p align="center">
+  <img src="images/menu-bar.png" width="100" alt="The three C, P and T indicators in the Mac menu bar">
+</p>
+
+**C** — CPU usage · **P** — memory pressure · **T** — CPU temperature
+
+Click the bars to open live charts. The right side shows per-core load, memory usage and component temperatures. This screenshot shows the Russian interface. English examples are below.
+
+<p align="center">
+  <a href="images/menu-open.png"><img src="images/menu-open.png" width="500" alt="BearCore on a Mac with the C, P and T bars above the open dashboard, three live charts and detailed readings."></a>
+</p>
+
+<details>
+<summary>Compare light and dark modes in English</summary>
+
+<p align="center">
+  <a href="images/en-light.png"><img src="images/en-light.png" width="48%" alt="CPU, memory pressure and temperature readings in light mode"></a>
+  <a href="images/en-dark.png"><img src="images/en-dark.png" width="48%" alt="The same dashboard in dark mode"></a>
+</p>
+
+</details>
 
 ## Install on your Mac
 
@@ -21,16 +45,7 @@ Exporting a video or compiling a project? Click the menu bar to see per-core CPU
 3. If macOS cannot verify the developer, click **Done** and double-click **Security** in the disk window. If you trust the source and verified the download, find BearCore under **Security** and choose **Open Anyway** if offered. Check the name again before confirming. Stop if macOS reports damage or malware. [Apple guidance](https://support.apple.com/en-us/102445)
 4. Review the terms and select **Accept and launch** if you agree. Notifications are optional. Launch at login is off by default.
 
-**Where is the app?** Look for C, P and T in the menu bar at the top of your screen. There is no Dock icon. Right-click to select and reorder up to three readings in **Menu Bar**. Change languages in **General → Language**. [Update or remove BearCore](INSTALL.md)
-
-## A closer look
-
-Compare the dashboard in light and dark mode. Select a screenshot to see it at full size.
-
-<p align="center">
-  <a href="images/en-light.png"><img src="images/en-light.png" width="48%" alt="CPU, memory pressure and temperature readings in light mode"></a>
-  <a href="images/en-dark.png"><img src="images/en-dark.png" width="48%" alt="The same dashboard in dark mode"></a>
-</p>
+**Where is the app?** BearCore lives in the menu bar. There is no Dock icon. Right-click to select and reorder up to three readings in **Menu Bar**. Change languages in **General → Language**. [Update or remove BearCore](INSTALL.md)
 
 ## Choose and reorder indicators
 
