@@ -1,0 +1,21 @@
+BearCore 1.4.4
+Terms of use for the free edition • December 28, 2026
+
+1. Software and rights
+The rights holder distributing the software under the name BearCore grants the user a free, non-exclusive license to BearCore 1.4.4 for macOS worldwide for the duration of the exclusive right. The rights holder grants this license directly to each recipient.
+
+2. Installation and use
+You may download the software, store it in memory, keep backup copies, install it and run it on any number of computers you lawfully use for your own personal or work needs. Clicking “Accept and launch” means that you accept these terms and start using the monitoring features. If you disagree, choose “Quit” and delete the app.
+
+3. Free redistribution
+You may copy, share and host the complete, unchanged archive online, including on GitHub, free of charge. Include the app, instructions, license, privacy information and third-party notices. Distributing the archive on these terms means that you accept them as a distributor. Recipients must be able to review the terms before use.
+
+This license does not permit selling copies, charging for access to the archive, distributing modified builds or claiming the software as your own work. Rights that cannot be restricted by law remain unaffected. Third-party materials are subject to their own licenses.
+
+4. Voluntary support
+All features are free. Contributions through CloudTips are voluntary. A contribution does not entitle you to access, extra features, priority, updates, technical support or any other service in return.
+
+5. Limitations
+BearCore provides estimates. It is not a diagnostic tool or a hardware protection system. Readings may be inaccurate, sensors may be unavailable, and alerts may be delayed or missed. Do not rely solely on BearCore to prevent overheating, failures or data loss. Keep backups.
+
+The software is provided “as is”. Uninterrupted operation and compatibility with all Macs and macOS versions are not guaranteed. To the extent allowed by law, the rights holder is not liable for losses arising from the use of the software or inability to use it. This does not exclude liability for intentional breaches or any other liability that cannot be limited by law.

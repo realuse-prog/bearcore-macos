@@ -1,0 +1,18 @@
+BearCore 1.4.4 • Privacy
+
+What happens on your Mac
+For charts and alerts, the app reads system metrics including usage, memory, temperatures, disk status, network speed, local IPv4, device names, the selected volume and battery levels. Chart history is kept in memory and limited to 60 readings per series. Preferences, selected devices and volume, widget positions, language and the accepted terms version are stored locally. Quitting stops monitoring. Removing the app may leave macOS preferences behind.
+
+Data transfer
+BearCore does not send readings to the developer, require registration, include built-in analytics or upload crash reports to a BearCore server. macOS services and Apple diagnostics work separately. Screenshots may reveal network addresses and device names. Hide them before sharing.
+
+Controls
+Launch at login is off unless you enable it in General. You can decline notifications or turn them off in macOS System Settings and still view readings. Choose “Quit” to stop monitoring.
+
+External services
+Selecting “Support BearCore” opens CloudTips in your browser. The link does not include readings, device names or settings. The site receives standard web request data including your IP address. You enter payment details with the external service. The app does not receive them. Processing and the information available to the recipient depend on the service’s terms at https://cloudtips.ru/legal-information
+
+Downloads and discussions on GitHub are handled outside BearCore and subject to GitHub’s terms. Never post personal information or payment documents publicly.
+
+Email
+Selecting the email address in About BearCore opens your mail app. BearCore does not automatically attach reports or send mail. If you send a message, the recipient will see your address, message and attachments. They may use these to review and answer your request. Do not include passwords, payment details or other sensitive information. For questions about processing or deleting correspondence, write to the same address.
