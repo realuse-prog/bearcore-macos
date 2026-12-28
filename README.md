@@ -6,6 +6,8 @@
 
 **[Download BearCore 1.4.4 for Mac ↓](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.zip)**　 [All releases](https://github.com/realuse-prog/bearcore-macos/releases)　 [License](License.txt)　 [Privacy](Privacy.txt)
 
+> Open this page in Safari or another browser and download the ZIP directly from GitHub. macOS may block a copy saved through Telegram.
+>
 > **First launch** · [Installation guide](INSTALL.md). This build has an ad hoc signature and lacks Developer ID signing and Apple notarization. If macOS cannot verify the developer, check the ZIP and review your options below. Keep system protections enabled.
 
 Exporting a video or compiling a project? Click the menu bar to see per-core CPU usage, memory pressure and CPU temperature. Pin a chart to your desktop to watch the load change while you work.

@@ -24,6 +24,8 @@ Look for `BearCore-1.4.4.zip: OK`. If a file is missing, check the folder and fi
 
 This build is locally signed (ad hoc). It has no Developer ID signature or Apple notarization. A local build may open without a warning while a downloaded copy triggers a check. If the welcome screen appears, go straight to step 5.
 
+**“The application BearCore.app can’t be opened” after a Telegram download.** This can happen before a developer warning appears. Open the [GitHub release](https://github.com/realuse-prog/bearcore-macos/releases/tag/v1.4.4) in Safari or another browser. Download the ZIP and checksum into a separate folder. Verify the ZIP as in step 2, extract it in Finder and move the newly downloaded app to Applications before opening it. If the error persists, stop and report your macOS version and the exact message. Keep the quarantine attribute intact.
+
 **Stop** if macOS reports malware, damage or tampering, or if you cannot verify the source. Never disable Gatekeeper. When in doubt, wait for a notarized build.
 
 If the warning only says that macOS cannot verify the developer or check the app for malicious software, proceed only if you trust the source and have checked that the file is unchanged.
