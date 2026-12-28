@@ -8,15 +8,15 @@
 
 > Use **Download BearCore** below the cover. **Code → Download ZIP** contains only the repository materials.
 >
-> **First launch** · [Installation guide](INSTALL.md). This build has an ad hoc signature and lacks Developer ID signing and Apple notarization. If macOS cannot verify the developer, check the ZIP and review your options below. Keep system protections enabled.
+> **First launch** · [Step-by-step guide with screenshots](INSTALL.md). This build has an ad hoc signature and lacks Developer ID signing and Apple notarization. If macOS cannot verify the developer, verify the DMG and follow the illustrated guide. Keep system protections enabled.
 
 Exporting a video or compiling a project? Click the menu bar to see per-core CPU usage, memory pressure and CPU temperature. Pin a chart to your desktop to watch the load change while you work.
 
 ## Install on your Mac
 
 1. Download and [verify the disk image](INSTALL.md). Double-click **BearCore-1.4.4.dmg** in Finder.
-2. Drag **BearCore.app** onto **Applications**. Wait for the copy to finish, then launch BearCore from Applications.
-3. If macOS cannot verify the developer, click **Done** and double-click **Security** in the disk window. If you trust the source and verified the download, find BearCore under **Security** and choose **Open Anyway** if offered. Stop if macOS reports damage or malware. [Apple guidance](https://support.apple.com/en-us/102445)
+2. Drag **BearCore.app** onto **Applications**. Wait for the copy to finish, press **Shift + Command + A** in Finder and launch BearCore from Applications.
+3. If macOS cannot verify the developer, click **Done** and double-click **Security** in the disk window. If you trust the source and verified the download, find BearCore under **Security** and choose **Open Anyway** if offered. Check the name again before confirming. Stop if macOS reports damage or malware. [Apple guidance](https://support.apple.com/en-us/102445)
 4. Review the terms and select **Accept and launch** if you agree. Notifications are optional. Launch at login is off by default.
 
 **Where is the app?** Look for C, P and T in the menu bar at the top of your screen. There is no Dock icon. Right-click to select and reorder up to three readings in **Menu Bar**. Change languages in **General → Language**. [Update or remove BearCore](INSTALL.md)
