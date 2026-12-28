@@ -6,6 +6,8 @@
 
 **[Скачать BearCore 1.4.4 для Mac ↓](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg)** · DMG, 1,38 МБ · [Установка](INSTALL.ru.md) · [SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg.sha256)
 
+[![Инструкция по установке — что делать, если macOS не открывает BearCore. Показать все шаги](images/guide-ru.png)](INSTALL.ru.md)
+
 > Нажмите ссылку **«Скачать BearCore»** под обложкой. В архиве **Code → Download ZIP** только материалы репозитория.
 >
 > **Установка и первый запуск** · [Пошаговая инструкция со снимками](INSTALL.ru.md). У сборки локальная подпись, нет Developer ID и нотариализации Apple. Если macOS не может проверить разработчика, проверьте образ DMG и следуйте инструкции. Не отключайте защиту системы.
