@@ -4,39 +4,41 @@
 
 **Before you download** — Open the Apple menu → **About This Mac**. You need an Apple M-series chip and macOS 13 Ventura or later. This build does not support Intel Macs. Individual temperature and battery readings depend on the hardware.
 
-## 1. Download the app
+## 1. Download the disk image
 
-Open [BearCore 1.4.4](https://github.com/realuse-prog/bearcore-macos/releases/tag/v1.4.4) and expand **Assets**. Save **BearCore-1.4.4.zip** and **BearCore-1.4.4.sha256** in the same folder. GitHub’s **Source code** archives contain the repository files only. If your browser unzips downloads automatically, keep the original ZIP for verification.
+In your browser, select **[Download BearCore 1.4.4 for Mac](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg)** and save the [checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg.sha256) in the same folder. Both files are under **Assets** on the [release page](https://github.com/realuse-prog/bearcore-macos/releases/latest). **Code → Download ZIP** and **Source code** contain no app. If macOS blocked an attachment from Telegram, download the DMG directly in your browser.
 
-## 2. Verify the ZIP
+## 2. Verify the file
 
-If both files are in Downloads, open Terminal and run `cd ~/Downloads && shasum -a 256 -c BearCore-1.4.4.sha256`. For another folder, open Terminal there and run `shasum -a 256 -c BearCore-1.4.4.sha256`.
+For files in Downloads, open Terminal and run
 
-Look for `BearCore-1.4.4.zip: OK`. If a file is missing, check the folder and filenames, including any suffix added by your browser. If the hash differs, **stop and discard the download**. A matching checksum confirms the bytes match the reference. It cannot verify the publisher. Use a separate trusted channel to confirm the hash when possible.
+```sh
+cd ~/Downloads && shasum -a 256 -c BearCore-1.4.4.dmg.sha256
+```
 
-## 3. Move BearCore to Applications
+Look for `BearCore-1.4.4.dmg: OK`. If a file is missing, check the folder and filenames. Stop on any mismatch. The checksum verifies file integrity, not the identity of the publisher.
 
-1. Double-click the ZIP in Finder. Read the [license](License.txt) and [privacy information](Privacy.txt) in the extracted folder.
-2. Open **Finder → Go → Go to Folder** (Shift–Command–G). Enter `~/Applications`. If it does not exist, create a folder named `Applications` in your home folder.
-3. Drag **BearCore.app** into that folder. Double-click it there. Finder may hide the .app extension.
+## 3. Copy BearCore to Applications
 
-## 4. If macOS blocks the first launch
+Double-click **BearCore-1.4.4.dmg** in Finder. **Guides** contains the [license](License.txt), [privacy information](Privacy.txt) and instructions in both languages. The arrow icon **Install.txt** opens a quick guide.
 
-This build is locally signed (ad hoc). It has no Developer ID signature or Apple notarization. A local build may open without a warning while a downloaded copy triggers a check. If the welcome screen appears, go straight to step 5.
+Drag **BearCore.app** onto **Applications**. If you cannot write there, press Shift–Command–G in Finder and enter `~/Applications`. Create an Applications folder in your home folder if needed and copy the app there.
 
-**“The application BearCore.app can’t be opened” after a Telegram download.** This can happen before a developer warning appears. Open the [GitHub release](https://github.com/realuse-prog/bearcore-macos/releases/tag/v1.4.4) in Safari or another browser. Download the ZIP and checksum into a separate folder. Verify the ZIP as in step 2, extract it in Finder and move the newly downloaded app to Applications before opening it. If the error persists, stop and report your macOS version and the exact message. Keep the quarantine attribute intact.
+Wait for the copy to finish. Launch the **installed copy** from Applications. Keep the disk window open until you finish.
 
-**Stop** if macOS reports malware, damage or tampering, or if you cannot verify the source. Never disable Gatekeeper. When in doubt, wait for a notarized build.
+## 4. If macOS cannot verify the app
 
-If the warning only says that macOS cannot verify the developer or check the app for malicious software, proceed only if you trust the source and have checked that the file is unchanged.
+This build uses an ad hoc signature and lacks Developer ID signing and Apple notarization. If the welcome screen appears, go to step 5. **Stop** if macOS reports damage, tampering or detected malware, or if you cannot verify the source. Keep Gatekeeper enabled.
 
-1. After attempting to open BearCore, go to **System Settings → Privacy & Security**. Scroll to **Security**.
-2. Look for **BearCore** and **Open Anyway**. Confirm that the prompt names this app. Follow the macOS prompt and choose **Open** if you decide to proceed.
-3. The option is available for about an hour after an attempted launch. Try opening the app again if the time elapsed. A managed Mac may restrict this option. If it is unavailable, contact your administrator or wait for a notarized build.
+If macOS says it cannot verify BearCore, click **Done**. Return to the disk window and double-click **Security**. It opens Privacy & Security. You can also reach this pane through Apple menu → System Settings.
 
-This exception applies to this app. A new build may prompt you again. [Apple’s guide to unidentified developers](https://support.apple.com/en-us/guide/mac-help/mh40616/mac) · [Understand security alerts](https://support.apple.com/en-us/102445)
+Scroll to **Security**. If you trust the source and verified the disk image, find the message about BearCore, select **Open Anyway** or **Open** and follow the prompts. Only you can approve this exception.
 
-## 5. Find the controls
+This button may be available for about an hour. If more time has passed, try opening the installed copy again. On a managed Mac, contact your administrator if the option is missing. [Apple guidance](https://support.apple.com/en-us/102445)
+
+## 5. Complete first launch
+
+No activation key, account or payment is required. If you previously accepted the terms, the welcome screen may not appear. Once the app is running, eject the BearCore disk in Finder using ⏏.
 
 The welcome screen opens in English. Choose **Русский** to read the terms in Russian. Select **Accept and launch** only if you agree. **Quit** exits without starting monitoring. Notifications are optional. Launch at login is off by default.
 
@@ -52,6 +54,6 @@ Click an indicator to see charts. Right-click it for **Menu Bar** settings. Open
 
 ## Update or remove
 
-**Update.** Verify the new ZIP first. If you enabled **Launch at login**, turn it off in **General** before moving the app. Quit BearCore, keep a backup of your previous version and replace it in the same folder. Open the new copy, review the terms and restore launch at login if desired.
+**Update.** Verify the new DMG first. If you enabled **Launch at login**, turn it off in **General** before moving the app. Quit BearCore, keep a backup of your previous version and replace it in the same folder. Open the new copy, review the terms and restore launch at login if desired.
 
 **Remove.** Disable **Launch at login**, choose **Quit**, then move BearCore.app to the Trash. macOS may retain preferences. Chart history is kept in memory and ends when you quit.
