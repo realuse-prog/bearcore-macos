@@ -22,18 +22,17 @@ Keep an eye on your Mac while exporting a video or compiling a project. Pin any 
 
 **C** — CPU usage · **P** — memory pressure · **T** — CPU temperature
 
-Click the bars to open live charts. The right side shows per-core load, memory usage and component temperatures. This screenshot shows the Russian interface. English examples are below.
+Click the bars to open live charts. The right side shows per-core load, memory usage and component temperatures.
 
 <p align="center">
-  <a href="images/menu-open.png"><img src="images/menu-open.png" width="500" alt="BearCore on a Mac with the C, P and T bars above the open dashboard, three live charts and detailed readings."></a>
+  <a href="images/en-dark.png"><img src="images/en-dark.png" width="500" alt="BearCore in dark mode showing CPU usage, memory pressure and CPU temperature with live charts and detailed readings."></a>
 </p>
 
 <details>
-<summary>Compare light and dark modes in English</summary>
+<summary>See the same dashboard in light mode</summary>
 
 <p align="center">
-  <a href="images/en-light.png"><img src="images/en-light.png" width="48%" alt="CPU, memory pressure and temperature readings in light mode"></a>
-  <a href="images/en-dark.png"><img src="images/en-dark.png" width="48%" alt="The same dashboard in dark mode"></a>
+  <a href="images/en-light.png"><img src="images/en-light.png" width="500" alt="CPU, memory pressure and temperature readings in light mode"></a>
 </p>
 
 </details>
