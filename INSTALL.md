@@ -8,7 +8,7 @@
 
 ## 1. Download BearCore from GitHub
 
-**[Download BearCore 1.5.0 for Mac · DMG, 1.70 MB](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg)** · [Download SHA-256 checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg.sha256)
+**[Download BearCore 1.5.0 (31) for Mac · DMG, 1.72 MB](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0-build31/BearCore-1.5.0.dmg)** · [Download SHA-256 checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0-build31/BearCore-1.5.0.dmg.sha256)
 
 Both links appear below the cover on the [project page](README.md) and under **Assets** in the [latest release](https://github.com/realuse-prog/bearcore-macos/releases/latest). **Code → Download ZIP** and **Source code** contain repository files only.
 
@@ -111,7 +111,7 @@ Click the indicators to see charts. Right-click for **Menu Bar** settings. If th
 
 Change languages in General → Language. When you switch apps, the windows hide and monitoring and desktop widgets continue until you choose Quit. Eject the **BearCore** disk using ⏏ in Finder. The installed copy keeps running.
 
-*The BearCore screenshots show build 30 of version 1.5.0 with sample data. The file list and macOS approval steps are illustrated with diagrams.*
+*The BearCore screenshots show build 31 of version 1.5.0 with sample data. The file list and macOS approval steps are illustrated with diagrams.*
 
 ## Change an indicator’s appearance
 

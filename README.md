@@ -4,7 +4,7 @@
 
 ![BearCore illustration showing CPU usage, memory pressure and CPU temperature](images/cover-en.svg)
 
-**[Download BearCore 1.5.0 for Mac ↓](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg)** · DMG, 1.70 MB · [Installation guide](INSTALL.md) · [SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg.sha256)
+**[Download BearCore 1.5.0 for Mac ↓](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0-build31/BearCore-1.5.0.dmg)** · DMG, 1.72 MB · [Installation guide](INSTALL.md) · [SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0-build31/BearCore-1.5.0.dmg.sha256)
 
 [![Installation guide — how to open BearCore on macOS. See all the steps](images/guide-en.png)](INSTALL.md)
 
@@ -14,7 +14,7 @@
 
 Keep an eye on your Mac while exporting a video or compiling a project. Pin any chart to your desktop to track changes as you work.
 
-**New in 1.5.0** · [History, events and sensor check](#v150). The screenshots show build 30 with sample data.
+**1.5.0 (31) · CPU average and peak temperatures** · [History, events and sensor check](#v150). The screenshots show build 31 with sample data.
 
 ## In the macOS menu bar
 
@@ -38,6 +38,10 @@ Click the bars to open live charts. The right side shows per-core load, memory u
 </p>
 
 </details>
+
+**CPU temperature in build 31.** The blue line shows the average across available CPU sensors. The orange line shows the highest reading from those same sensors at each sample. Minute summaries retain the highest peak for each minute. In temperature settings, you can select the peak or an individual sensor.
+
+BearCore selects SMC channels by chip model for M1 through M5. A dash means no matching reading was available. We tested on an M4 Pro and checked sensor mappings and calculations for other chips in software. When comparing with Stats, select **Average CPU** and allow for differences in sampling time and enabled sensors.
 
 <a id="v150"></a>
 
@@ -96,7 +100,7 @@ Track CPU and GPU load, RAM use, memory pressure, temperatures, network traffic,
 
 ## Verify the download
 
-Save the [checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg.sha256) alongside the disk image. In that folder run `shasum -a 256 -c BearCore-1.5.0.dmg.sha256`. Expect `BearCore-1.5.0.dmg: OK`. Stop if it does not match.
+Save the [checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0-build31/BearCore-1.5.0.dmg.sha256) alongside the disk image. In that folder run `shasum -a 256 -c BearCore-1.5.0.dmg.sha256`. Expect `BearCore-1.5.0.dmg: OK`. Stop if it does not match.
 
 ## Feedback and support
 

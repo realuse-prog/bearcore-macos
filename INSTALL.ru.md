@@ -8,7 +8,7 @@
 
 ## 1. Скачайте BearCore с GitHub
 
-**[Скачать BearCore 1.5.0 для Mac · DMG, 1,70 МБ](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg)** · [Скачать контрольную сумму SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg.sha256)
+**[Скачать BearCore 1.5.0 (31) для Mac · DMG, 1,72 МБ](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0-build31/BearCore-1.5.0.dmg)** · [Скачать контрольную сумму SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0-build31/BearCore-1.5.0.dmg.sha256)
 
 На [странице проекта](README.ru.md) обе ссылки находятся под обложкой. В [разделе Releases](https://github.com/realuse-prog/bearcore-macos/releases/latest) они есть в списке **Assets**. В архивах **Code → Download ZIP** и **Source code** самой программы нет.
 
@@ -116,7 +116,7 @@ cd ~/Downloads && shasum -a 256 -c BearCore-1.5.0.dmg.sha256
 
 Язык можно сменить в «Основные» → «Язык / Language». При переходе в другую программу окна скрываются, мониторинг и виджеты продолжают работать до выхода. Извлеките диск **BearCore** кнопкой ⏏ в Finder. Установленная программа продолжит работу.
 
-*Окна BearCore 1.5.0 (30) сняты на macOS 26.6.2 с демонстрационными показаниями. Ссылки и файлы загрузки показаны схематично. Названия кнопок и оформление зависят от версии и языка macOS.*
+*Окна BearCore 1.5.0 (31) сняты на macOS 26.6.2 с демонстрационными показаниями. Ссылки и файлы загрузки показаны схематично. Названия кнопок и оформление зависят от версии и языка macOS.*
 
 ## Как сменить вид индикатора
 
