@@ -1,7 +1,7 @@
-BearCore 1.4.4 • Privacy
+BearCore 1.5.0 • Privacy
 
 What happens on your Mac
-For charts and alerts, the app reads system metrics including usage, memory, temperatures, disk status, network speed, local IPv4, device names, the selected volume and battery levels. Chart history is kept in memory and limited to 60 readings per series. Preferences, selected devices and volume, widget positions, language and the accepted terms version are stored locally. Quitting stops monitoring. Removing the app may leave macOS preferences behind.
+For charts and alerts, the app reads system metrics including usage, memory, temperatures, disk status, network speed, local IPv4, device names, the selected volume and battery levels. Until you quit, memory holds short charts of up to 60 readings, individual readings for 15 minutes, minute summaries for up to 24 hours and up to 20 session events. Events may include a Bluetooth device name. The optional sensor check shows the chip model, macOS and BearCore versions, timing and reading counts. Copy report puts the report on the system clipboard. Preferences, selected devices and volume, widget positions, language and the accepted terms version are stored locally. Quitting stops monitoring. Removing the app may leave macOS preferences behind.
 
 Data transfer
 BearCore does not send readings to the developer, require registration, include built-in analytics or upload crash reports to a BearCore server. macOS services and Apple diagnostics work separately. Screenshots may reveal network addresses and device names. Hide them before sharing.

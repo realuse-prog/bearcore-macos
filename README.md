@@ -4,7 +4,7 @@
 
 ![BearCore illustration showing CPU usage, memory pressure and CPU temperature](images/cover-en.svg)
 
-**[Download BearCore 1.4.4 for Mac ↓](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg)** · DMG, 1.38 MB · [Installation guide](INSTALL.md) · [SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg.sha256)
+**[Download BearCore 1.5.0 for Mac ↓](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg)** · DMG, 1.70 MB · [Installation guide](INSTALL.md) · [SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg.sha256)
 
 [![Installation guide — how to open BearCore on macOS. See all the steps](images/guide-en.png)](INSTALL.md)
 
@@ -13,6 +13,8 @@
 > **First launch** · [Step-by-step guide with screenshots](INSTALL.md). This build has an ad hoc signature and lacks Developer ID signing and Apple notarization. If macOS cannot verify the developer, verify the DMG and follow the illustrated guide. Keep system protections enabled.
 
 Keep an eye on your Mac while exporting a video or compiling a project. Pin any chart to your desktop to track changes as you work.
+
+**New in 1.5.0** · [History, events and sensor check](#v150). The screenshots show build 30 with sample data.
 
 ## In the macOS menu bar
 
@@ -37,9 +39,31 @@ Click the bars to open live charts. The right side shows per-core load, memory u
 
 </details>
 
+<a id="v150"></a>
+
+## History, events and sensor check
+
+Click the menu bar indicators to find three new controls below the charts.
+
+- **History** lines up three readings on one timeline. Drag across a chart to zoom in. Detailed samples cover the last 15 minutes, with minute summaries for up to 24 hours.
+- **Events** lists the last 20 events from enabled rules. Select an event to see it on the chart. Quitting BearCore clears history and events.
+- **Sensor check** compares temperature readings before and after reconnecting to the sensors. The check takes one minute. You can copy the report.
+
+Open **Settings → Notifications** for examples using your thresholds. With “50% or higher for 1 minute”, a brief spike to 50% won’t trigger an alert. Accessory battery alerts trigger when the charge drops.
+
+<p align="center">
+  <a href="images/en-history.png"><img src="images/en-history.png" width="48%" alt="Three readings over five minutes"></a>
+  <a href="images/en-events.png"><img src="images/en-events.png" width="48%" alt="Event detail and peak"></a>
+</p>
+
+<p align="center">
+  <a href="images/en-check.png"><img src="images/en-check.png" width="48%" alt="Temperature sensor check"></a>
+  <a href="images/en-alerts.png"><img src="images/en-alerts.png" width="48%" alt="Notification examples"></a>
+</p>
+
 ## Install on your Mac
 
-1. Download and [verify the disk image](INSTALL.md). Double-click **BearCore-1.4.4.dmg** in Finder.
+1. Download and [verify the disk image](INSTALL.md). Double-click **BearCore-1.5.0.dmg** in Finder.
 2. Drag **BearCore.app** onto **Applications**. Wait for the copy to finish, press **Shift + Command + A** in Finder and launch BearCore from Applications.
 3. If macOS cannot verify the developer, click **Done** and double-click **Security** in the disk window. If you trust the source and verified the download, find BearCore under **Security** and choose **Open Anyway** if offered. Check the name again before confirming. Stop if macOS reports damage or malware. [Apple guidance](https://support.apple.com/en-us/102445)
 4. Review the terms and select **Accept and launch** if you agree. Notifications are optional. Launch at login is off by default.
@@ -72,7 +96,7 @@ Track CPU and GPU load, RAM use, memory pressure, temperatures, network traffic,
 
 ## Verify the download
 
-Save the [checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg.sha256) alongside the disk image. In that folder run `shasum -a 256 -c BearCore-1.4.4.dmg.sha256`. Expect `BearCore-1.4.4.dmg: OK`. Stop if it does not match.
+Save the [checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg.sha256) alongside the disk image. In that folder run `shasum -a 256 -c BearCore-1.5.0.dmg.sha256`. Expect `BearCore-1.5.0.dmg: OK`. Stop if it does not match.
 
 ## Feedback and support
 

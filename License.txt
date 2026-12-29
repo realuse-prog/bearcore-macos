@@ -1,8 +1,8 @@
-BearCore 1.4.4
+BearCore 1.5.0
 Terms of use for the free edition • December 28, 2026
 
 1. Software and rights
-The rights holder distributing the software under the name BearCore grants the user a free, non-exclusive license to BearCore 1.4.4 for macOS worldwide for the duration of the exclusive right. The rights holder grants this license directly to each recipient.
+The rights holder distributing the software under the name BearCore grants the user a free, non-exclusive license to BearCore 1.5.0 for macOS worldwide for the duration of the exclusive right. The rights holder grants this license directly to each recipient.
 
 2. Installation and use
 You may download the software, store it in memory, keep backup copies, install it and run it on any number of computers you lawfully use for your own personal or work needs. Clicking “Accept and launch” means that you accept these terms and start using the monitoring features. If you disagree, choose “Quit” and delete the app.

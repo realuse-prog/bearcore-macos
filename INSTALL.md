@@ -8,7 +8,7 @@
 
 ## 1. Download BearCore from GitHub
 
-**[Download BearCore 1.4.4 for Mac · DMG, 1.38 MB](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg)** · [Download SHA-256 checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg.sha256)
+**[Download BearCore 1.5.0 for Mac · DMG, 1.70 MB](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg)** · [Download SHA-256 checksum](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg.sha256)
 
 Both links appear below the cover on the [project page](README.md) and under **Assets** in the [latest release](https://github.com/realuse-prog/bearcore-macos/releases/latest). **Code → Download ZIP** and **Source code** contain repository files only.
 
@@ -16,7 +16,7 @@ Both links appear below the cover on the [project page](README.md) and under **A
 
 ## 2. Find and verify the image
 
-Open Downloads in Finder. **BearCore-1.4.4.dmg** is the disk image. The **.sha256** file is for verification. If you received a Telegram attachment, use the direct browser download above.
+Open Downloads in Finder. **BearCore-1.5.0.dmg** is the disk image. The **.sha256** file is for verification. If you received a Telegram attachment, use the direct browser download above.
 
 <img src="images/install/en-files.png" width="620" alt="The DMG holds the app. The SHA-256 file holds the checksum.">
 
@@ -26,16 +26,18 @@ Open Downloads in Finder. **BearCore-1.4.4.dmg** is the disk image. The **.sha25
 Save both files in Downloads with their original names. Open Terminal and run
 
 ```sh
-cd ~/Downloads && shasum -a 256 -c BearCore-1.4.4.dmg.sha256
+cd ~/Downloads && shasum -a 256 -c BearCore-1.5.0.dmg.sha256
 ```
 
-Look for `BearCore-1.4.4.dmg: OK`. If a file is missing, check the folder and filenames. Stop on any mismatch. The checksum verifies file integrity. It cannot establish the publisher’s identity.
+Look for `BearCore-1.5.0.dmg: OK`. If a file is missing, check the folder and filenames. Stop on any mismatch. The checksum verifies file integrity. It cannot establish the publisher’s identity.
 
 </details>
 
 ## 3. Copy the app to Applications
 
-Double-click **BearCore-1.4.4.dmg** in Finder. Drag the bear icon **BearCore.app** on the left onto **Applications** on the right. Keep the disk window open until the installation is complete.
+Double-click **BearCore-1.5.0.dmg** in Finder. Drag the bear icon **BearCore.app** on the left onto **Applications** on the right. Keep the disk window open until the installation is complete.
+
+<img src="images/install/install.png" width="575" alt="BearCore 1.5.0 disk image in Finder">
 
 <img src="images/install/drag.png" width="575" alt="Drag the BearCore icon on the left to the Applications folder on the right.">
 
@@ -109,7 +111,7 @@ Click the indicators to see charts. Right-click for **Menu Bar** settings. If th
 
 Change languages in General → Language. When you switch apps, the windows hide and monitoring and desktop widgets continue until you choose Quit. Eject the **BearCore** disk using ⏏ in Finder. The installed copy keeps running.
 
-*The BearCore screenshots show version 1.4.4. The welcome window was captured in a separate interface test. The file list and macOS approval steps are illustrated with diagrams.*
+*The BearCore screenshots show build 30 of version 1.5.0 with sample data. The file list and macOS approval steps are illustrated with diagrams.*
 
 ## Change an indicator’s appearance
 

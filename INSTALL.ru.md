@@ -8,17 +8,17 @@
 
 ## 1. Скачайте BearCore с GitHub
 
-**[Скачать BearCore 1.4.4 для Mac · DMG, 1,38 МБ](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg)** · [Скачать контрольную сумму SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.4.4/BearCore-1.4.4.dmg.sha256)
+**[Скачать BearCore 1.5.0 для Mac · DMG, 1,70 МБ](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg)** · [Скачать контрольную сумму SHA-256](https://github.com/realuse-prog/bearcore-macos/releases/download/v1.5.0/BearCore-1.5.0.dmg.sha256)
 
 На [странице проекта](README.ru.md) обе ссылки находятся под обложкой. В [разделе Releases](https://github.com/realuse-prog/bearcore-macos/releases/latest) они есть в списке **Assets**. В архивах **Code → Download ZIP** и **Source code** самой программы нет.
 
-<img src="images/install/download.png" width="660" alt="Ссылка «Скачать BearCore» и SHA-256 под обложкой на GitHub">
+<img src="images/install/download.png" width="660" alt="Схема ссылок на образ и контрольную сумму">
 
 ## 2. Найдите и проверьте образ
 
-Откройте «Загрузки» в Finder. Для установки нужен файл **BearCore-1.4.4.dmg**. Второй файл с окончанием **.sha256** нужен только для проверки. Если вы получили вложение из Telegram, скачайте образ по ссылке выше через браузер.
+Откройте «Загрузки» в Finder. Для установки нужен файл **BearCore-1.5.0.dmg**. Второй файл с окончанием **.sha256** нужен только для проверки. Если вы получили вложение из Telegram, скачайте образ по ссылке выше через браузер.
 
-<img src="images/install/files.png" width="480" alt="В Загрузках два файла. Выделен образ BearCore-1.4.4.dmg">
+<img src="images/install/files.png" width="480" alt="Схема файлов в Загрузках. Откройте BearCore-1.5.0.dmg">
 
 <details>
 <summary><strong>Как проверить, что образ скачался без изменений</strong></summary>
@@ -26,16 +26,18 @@
 Сохраните оба файла в «Загрузки» под исходными именами. Откройте «Терминал» и вставьте команду
 
 ```sh
-cd ~/Downloads && shasum -a 256 -c BearCore-1.4.4.dmg.sha256
+cd ~/Downloads && shasum -a 256 -c BearCore-1.5.0.dmg.sha256
 ```
 
-Должно появиться `BearCore-1.4.4.dmg: OK`. Если файл не найден, проверьте папку и имена. При несовпадении остановитесь. Контрольная сумма позволяет проверить целостность файла. Личность разработчика она не подтверждает.
+Должно появиться `BearCore-1.5.0.dmg: OK`. Если файл не найден, проверьте папку и имена. При несовпадении остановитесь. Контрольная сумма позволяет проверить целостность файла. Личность разработчика она не подтверждает.
 
 </details>
 
 ## 3. Скопируйте приложение в «Программы»
 
-Дважды нажмите **BearCore-1.4.4.dmg**. В открывшемся окне перетащите медведя **BearCore.app** слева на папку **Applications** справа. Оставьте это окно открытым до конца установки.
+Дважды нажмите **BearCore-1.5.0.dmg**. В открывшемся окне перетащите медведя **BearCore.app** слева на папку **Applications** справа. Оставьте это окно открытым до конца установки.
+
+<img src="images/install/install.png" width="575" alt="Образ BearCore 1.5.0 в Finder">
 
 <img src="images/install/drag.png" width="575" alt="Перетащите значок BearCore слева на папку «Программы» справа">
 
@@ -114,7 +116,7 @@ cd ~/Downloads && shasum -a 256 -c BearCore-1.4.4.dmg.sha256
 
 Язык можно сменить в «Основные» → «Язык / Language». При переходе в другую программу окна скрываются, мониторинг и виджеты продолжают работать до выхода. Извлеките диск **BearCore** кнопкой ⏏ в Finder. Установленная программа продолжит работу.
 
-*Снимки сделаны на macOS 26.6.2. Окна приветствия показаны в отдельном тесте интерфейса BearCore 1.4.4. Названия кнопок и оформление зависят от версии и языка macOS.*
+*Окна BearCore 1.5.0 (30) сняты на macOS 26.6.2 с демонстрационными показаниями. Ссылки и файлы загрузки показаны схематично. Названия кнопок и оформление зависят от версии и языка macOS.*
 
 ## Как сменить вид индикатора
 
